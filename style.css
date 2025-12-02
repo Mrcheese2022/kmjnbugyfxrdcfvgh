@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+.title{
+    text-align: center;
+}
+.main{
+    display: grid;
+    width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    grid-template-columns: repeat(4, 1fr ) ;
+    grid-template-rows: repeat(7, 150px) ;
+    grid-column-gap: 20px ;
+    grid-row-gap:20px ;
+    
+}
+.item{
+    background-color: tan;
+    border: 1px solid ;
+    font-size: 30px;
+}
+.box-1{
+    background-image: url(./img/img-1.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center ;
+}
+.box-2{
+    grid-column: 2/3;
+    grid-row: 1/3;
+    background-image: url(./img/img-2.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center ;
+}
+.box-3{
+    background-image: url(./img/img-3.png);
+    background-size: 120%;
+    background-repeat: no-repeat;
+    background-position: center ;
+}
+.box-4{
+    grid-column: 4/4;
+    grid-row: 1/3;
+    background-image: url(./img/img-4.png);
+    background-size: 120%;
+    background-repeat: no-repeat;
+    background-position: center ;
+
+}
+.box-5{
+    grid-column: 1/2;
+    grid-row: 2/4;
+     background-image: url(./img/img-5.png);
+    background-size: 120%;
+    background-repeat: no-repeat;
+    background-position: center ;
+    
+}
+.box-7{
+     background-image: url(./img/img-7.png);
+    background-size: 120%;
+    background-repeat: no-repeat;
+    background-position: center ;
+}
+.box-6{
+    grid-row: 2/5;
+     background-image: url(./img/img-6.png);
+    background-size: 150%;
+    background-repeat: no-repeat;
+    background-position: center ;
+}
+.box-8{
+    background-image: url(./img/img-8.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center ;
+}
+.box-9{
+    grid-row: 4/7;
+    background-image: url(./img/img-9.png);
+    background-size: 150%;
+    background-repeat: no-repeat;
+    background-position: center ;
+
+}
+.box-10{
+    grid-row: 4/6;
+    background-image: url(./img/img-10.png);
+    background-size: 150%;
+    background-repeat: no-repeat;
+    background-position: center ;
+}
+.box-11{
+      background-image: url(./img/img-11.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center ;
+}
+.box-12{
+    grid-row: 5/7;
+      background-image: url(./img/img-12.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center ;
+}
+.box-13{
+     grid-row: 6/8;
+    background-image: url(./img/img-13.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center ;
+}
+.box-14{
+    background-image: url(./img/img-14.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center ;
+}
+.box-15{
+    background-image: url(./img/img15.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center ;
+}
+.box-16{
+    grid-column: 4/5;
+    grid-row: 5/8;
+    background-image: url(./img/img-16.png);
+    background-size: 150%;
+    background-repeat: no-repeat;
+    background-position: center ;
+}
+.title-2{
+    text-align: center;
+}
+
